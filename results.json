@@ -1,0 +1,38 @@
+[
+  {
+    "feature": "f0",
+    "psi": 1.155,
+    "importance": 0.1935,
+    "accuracy_lost": 0.103
+  },
+  {
+    "feature": "f1",
+    "psi": 1.0937,
+    "importance": 0.5434,
+    "accuracy_lost": 0.2672
+  },
+  {
+    "feature": "f2",
+    "psi": 0.9053,
+    "importance": 0.1485,
+    "accuracy_lost": 0.1587
+  },
+  {
+    "feature": "f3",
+    "psi": 0.9426,
+    "importance": 0.0399,
+    "accuracy_lost": 0.0028
+  },
+  {
+    "feature": "f4",
+    "psi": 0.9151,
+    "importance": 0.0364,
+    "accuracy_lost": 0.0005
+  },
+  {
+    "feature": "f5",
+    "psi": 0.9895,
+    "importance": 0.0384,
+    "accuracy_lost": 0.0002
+  }
+]
